@@ -15,30 +15,38 @@ No match times have been published for Friday, 11 December. The confirmed match 
 - All matches Best-of-Three (BO3)
 - 23 matches in total
 - FACEIT tournament infrastructure
+- The four highest VRS-ranked teams among the 12 Round of 24 winners receive a bye directly to the Quarter-Finals.
 
 ## Match Schedule
 
 ### Saturday, 12 December 2026 — Main Stage
 
-| Stage | Matches | Format | Start time |
-|---|---:|---|---:|
-| Round of 24 | 12 | BO3 | **11:00 CET** |
-| Round of 12 | 6 | BO3 | **14:00 CET** |
-| Quarter-Finals | 2 | BO3 | **17:30 CET** |
+| Stage | Teams | Matches | Format | Start time |
+|---|---:|---:|---|---:|
+| Round of 24 | 24 | 12 | BO3 | **11:00 CET** |
+| Round of 12 | 8 | 4 | BO3 | **14:00 CET** |
+| Quarter-Finals | 8 | 4 | BO3 | **17:30 CET** |
+
+**Round of 12 byes:** After the Round of 24, the four highest VRS-ranked teams among the 12 advancing teams proceed directly to the Quarter-Finals. The other eight teams play four Round of 12 matches. The four winners join the four bye recipients in the Quarter-Finals.
 
 ### Sunday, 13 December 2026 — Finals
 
-| Stage | Matches | Format | Start time |
-|---|---:|---|---:|
-| Semi-Final 1 | 1 | BO3 | **12:00 CET** |
-| Semi-Final 2 | 1 | BO3 | **15:00 CET** |
-| Grand Final | 1 | BO3 | **18:30 CET** |
+| Stage | Teams | Matches | Format | Start time |
+|---|---:|---:|---|---:|
+| Semi-Final 1 | 4 | 1 | BO3 | **12:00 CET** |
+| Semi-Final 2 | 4 | 1 | BO3 | **15:00 CET** |
+| Grand Final | 2 | 1 | BO3 | **18:30 CET** |
 
 ## Bracket Progression
 
-The two highest-seeded teams receive a bye directly to the Semifinals. After the Round of 12, the remaining six teams are divided as follows: the two highest-seeded teams advance to the Semifinals, while the other four teams compete in two Quarter-Final matches. The Quarter-Final winners complete the four-team Semifinal stage.
+1. All 24 teams compete in the Round of 24. The 12 winners advance.
+2. The four highest VRS-ranked teams among those 12 advancing teams receive byes to the Quarter-Finals.
+3. The remaining eight teams play four Round of 12 matches.
+4. The four Round of 12 winners join the four bye recipients, creating an eight-team Quarter-Final stage.
+5. The four Quarter-Final winners advance to the Semi-Finals.
+6. The two Semi-Final winners meet in the Grand Final.
 
-Seeding and bye allocation will be confirmed by Tournament Administration before the competition.
+Seeding and bye allocation will be confirmed by Tournament Administration before the competition. VRS ranking will be used to determine the four bye recipients from the 12 Round of 24 winners.
 
 ## Matchday Requirements
 
