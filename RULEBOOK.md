@@ -8,17 +8,18 @@ See [SCHEDULE.md](SCHEDULE.md) for match timeslots and further scheduling update
 
 ## 1. Tournament Format
 
-The Frost & Fire Cup Europe 2026 is an online Counter-Strike 2 tournament organized by CrossFire EU, featuring 24 participating teams. The event takes place from **11–13 December 2026**. The competition uses a Single Elimination bracket with a preliminary progression designed for 24 teams.
+The Frost & Fire Cup Europe 2026 is an online Counter-Strike 2 tournament organized by CrossFire EU, featuring 24 participating teams. The event takes place from **11–13 December 2026**. The competition uses a Single Elimination bracket and a staged progression that places eight teams in the Quarter-Finals.
 
-- Round of 24: 12 matches, BO3 (24 teams → 12 teams).
-- Round of 12: 6 matches, BO3 (12 teams → 6 teams).
-- Quarterfinals: 2 matches, BO3 (the four teams outside the two semifinal bye positions compete for the remaining semifinal places).
-- Semifinals: 2 matches, BO3 (the two quarterfinal winners join the two highest-seeded teams who received a bye).
-- Grand Final: 1 match, BO3 (2 teams → champion).
-- The two highest-seeded teams receive a bye directly to the Semifinals. Seeding and bye allocation will be confirmed by Tournament Administration before the competition.
+- **Round of 24:** 12 matches, BO3. All 24 teams compete; the 12 winners advance.
+- **Round of 12:** 4 matches, BO3. The four highest VRS-ranked teams among the 12 Round of 24 winners receive byes to the Quarter-Finals. The other eight teams compete in four matches; the four winners advance.
+- **Quarter-Finals:** 4 matches, BO3. The four Round of 12 winners join the four teams that received byes, creating an eight-team Quarter-Final stage.
+- **Semi-Finals:** 2 matches, BO3. The four Quarter-Final winners compete for a place in the Grand Final.
+- **Grand Final:** 1 match, BO3. The two Semi-Final winners compete for the championship.
 - All matches are played in full BO3 format. No pre-agreed results, shortened series or altered formats are permitted.
-- There are 23 matches in total.
+- There are **23 matches in total**.
 - Player cameras are mandatory for all players throughout every official match (Section 29.2).
+
+**Bye allocation:** VRS ranking is used to determine the four bye recipients from the 12 teams that advance from the Round of 24. The four highest VRS-ranked teams in that group proceed directly to the Quarter-Finals. Tournament Administration will verify and publish the seeding and bye allocation before the Round of 12.
 
 The Grand Final winner is crowned Frost & Fire Cup Europe 2026 Champion.
 
