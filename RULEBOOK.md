@@ -23,6 +23,51 @@ The Frost & Fire Cup Europe 2026 is an online Counter-Strike 2 tournament organi
 
 The Grand Final winner is crowned Frost & Fire Cup Europe 2026 Champion.
 
+
+### 1.1 Official Bracket Layout
+
+The tournament bracket follows the progression below. This layout defines qualification and the number of matches at each stage; it does not predetermine team names or exact pairings.
+
+```text
+ROUND OF 24 — 24 TEAMS / 12 BO3 MATCHES
+                    │
+             12 match winners
+                    │
+       ┌────────────┴────────────┐
+       │                         │
+4 highest VRS-ranked       Remaining 8 teams
+winners receive BYES             │
+to Quarter-Finals                │
+                         ROUND OF 12
+                         4 BO3 matches
+                                │
+                         4 match winners
+       │                         │
+       └────────────┬────────────┘
+                    │
+          QUARTER-FINALS
+             8 TEAMS
+             4 BO3 matches
+                    │
+              4 winners
+                    │
+             SEMI-FINALS
+              4 TEAMS
+             2 BO3 matches
+                    │
+              2 winners
+                    │
+             GRAND FINAL
+               2 TEAMS
+               1 BO3
+                    │
+                CHAMPION
+```
+
+**Bye and pairing procedure:** The four bye recipients are the four highest VRS-ranked teams among the 12 Round of 24 winners. The other eight Round of 24 winners compete in the four Round of 12 matches. Each Round of 12 winner advances to the Quarter-Finals and is paired with one of the four bye recipients. Tournament Administration will publish the official bracket and confirm all Quarter-Final and Semi-Final pairings before those matches are played.
+
+The bracket contains 23 matches in total: 12 Round of 24, 4 Round of 12, 4 Quarter-Finals, 2 Semi-Finals and 1 Grand Final.
+
 ## 2. Match Platform
 
 All official matches must be played through the designated FACEIT tournament infrastructure. Players must use their tournament-registered FACEIT account and the correct associated Steam account, use FACEIT Anti-Cheat whenever required, join the official match room before match time, and follow administrator instructions. Players may not use another player's account. Account sharing, account substitution and unauthorized stand-ins are prohibited. Players must have a compliant player camera setup ready for every official match.
