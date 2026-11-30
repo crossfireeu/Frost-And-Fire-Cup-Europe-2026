@@ -37,6 +37,45 @@ No match times have been published for Friday, 11 December. The confirmed match 
 | Semi-Final 2 | 4 | 1 | BO3 | **15:00 CET** |
 | Grand Final | 2 | 1 | BO3 | **18:30 CET** |
 
+## Official Bracket Layout
+
+The bracket follows this progression. Team names and exact pairings will be inserted by Tournament Administration once the draw and VRS-based bye allocation are confirmed.
+
+```text
+ROUND OF 24 — 24 TEAMS (12 MATCHES)
+Match 1  ─┐
+Match 2  ─┴─ 12 winners advance
+Match 3  ─┐
+Match 4  ─┴─
+Match 5  ─┐
+Match 6  ─┴─
+Match 7  ─┐
+Match 8  ─┴─
+Match 9  ─┐
+Match 10 ─┴─
+Match 11 ─┐
+Match 12 ─┴─
+
+12 ROUND OF 24 WINNERS
+        │
+        ├── 4 highest VRS-ranked winners receive BYES ─────────┐
+        │                                                      │
+        └── Remaining 8 teams                                  │
+              │                                               │
+              ├── ROUND OF 12 — Match 1 ─ Winner ──────────────┤
+              ├── ROUND OF 12 — Match 2 ─ Winner ──────────────┤
+              ├── ROUND OF 12 — Match 3 ─ Winner ──────────────┤
+              └── ROUND OF 12 — Match 4 ─ Winner ──────────────┤
+                                                              │
+QUARTER-FINALS — 8 TEAMS (4 MATCHES)                           │
+QF 1: Bye recipient + Round of 12 winner ─┐                    │
+QF 2: Bye recipient + Round of 12 winner ─┴─ Semi-Final 1 ─┐   │
+QF 3: Bye recipient + Round of 12 winner ─┐                ├───┴─ GRAND FINAL
+QF 4: Bye recipient + Round of 12 winner ─┴─ Semi-Final 2 ─┘
+```
+
+**Bracket note:** The diagram illustrates the number of teams and qualification route, not the final match pairings. Tournament Administration will publish the official bracket, including which bye recipient faces each Round of 12 winner and the Semi-Final paths, before the relevant matches.
+
 ## Bracket Progression
 
 1. All 24 teams compete in the Round of 24. The 12 winners advance.
