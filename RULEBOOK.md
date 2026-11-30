@@ -19,7 +19,13 @@ The Frost & Fire Cup Europe 2026 is an online Counter-Strike 2 tournament organi
 - There are **23 matches in total**.
 - Player cameras are mandatory for all players throughout every official match (Section 29.2).
 
-**Bye allocation:** VRS ranking is used to determine the four bye recipients from the 12 teams that advance from the Round of 24. The four highest VRS-ranked teams in that group proceed directly to the Quarter-Finals. Tournament Administration will verify and publish the seeding and bye allocation before the Round of 12.
+**Seeding and bye allocation — ranking priority:** The four bye recipients are determined from the 12 teams that advance from the Round of 24, using the following ranking hierarchy:
+
+1. **VRS World Ranking:** Teams with an eligible VRS ranking are seeded first, in ranking order.
+2. **HLTV World Ranking:** If there are no VRS-ranked teams among the eligible teams, the HLTV World Ranking is used to determine seeding.
+3. **ESEA League Season 59 Score:** If there are no eligible teams ranked in either the VRS World Ranking or the HLTV World Ranking, the ESEA League Season 59 Score is used to determine seeding.
+
+The applicable ranking source is used to order the eligible teams and identify the four highest-seeded teams, who receive byes directly to the Quarter-Finals. Tournament Administration will verify the relevant ranking/score data and publish the seeding and bye allocation before the Round of 12.
 
 The Grand Final winner is crowned Frost & Fire Cup Europe 2026 Champion.
 
@@ -64,7 +70,7 @@ to Quarter-Finals                │
                 CHAMPION
 ```
 
-**Bye and pairing procedure:** The four bye recipients are the four highest VRS-ranked teams among the 12 Round of 24 winners. The other eight Round of 24 winners compete in the four Round of 12 matches. Each Round of 12 winner advances to the Quarter-Finals and is paired with one of the four bye recipients. Tournament Administration will publish the official bracket and confirm all Quarter-Final and Semi-Final pairings before those matches are played.
+**Bye and pairing procedure:** The four bye recipients are the four highest-seeded teams among the 12 Round of 24 winners, determined using the ranking priority in Section 1: VRS World Ranking first, HLTV World Ranking if no VRS-ranked teams are eligible, and ESEA League Season 59 Score if neither ranking is available for the eligible teams. The other eight Round of 24 winners compete in the four Round of 12 matches. Each Round of 12 winner advances to the Quarter-Finals and is paired with one of the four bye recipients. Tournament Administration will publish the official bracket and confirm all Quarter-Final and Semi-Final pairings before those matches are played.
 
 The bracket contains 23 matches in total: 12 Round of 24, 4 Round of 12, 4 Quarter-Finals, 2 Semi-Finals and 1 Grand Final.
 
