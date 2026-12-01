@@ -237,7 +237,7 @@ Players, coaches and team representatives may not bet on their own matches, matc
 
 ## 28. Prize Pool
 
-The total prize pool is **€1,000**.
+The total prize pool is **$1,000**.
 
 The final prize distribution by placement will be published by CrossFire EU Tournament Administration before the start of the competition. Payments will be processed after the tournament and after pending disciplinary/protest investigations are resolved. The organizer may request valid payment information from winning teams.
 
@@ -296,4 +296,4 @@ By registering for the Frost & Fire Cup Europe 2026, every team and player confi
 
 **CROSSFIRE EU TOURNAMENT ADMINISTRATION**  
 Frost & Fire Cup Europe 2026 • Counter-Strike 2 Online Tournament
-24 Teams • Single Elimination • 23 BO3 Matches • Mandatory Webcams in Every Official Match • €1,000 Prize Pool
+24 Teams • Single Elimination • 23 BO3 Matches • Mandatory Webcams in Every Official Match • $1,000 Prize Pool
