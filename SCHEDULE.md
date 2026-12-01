@@ -15,7 +15,7 @@ No match times have been published for Friday, 11 December. The confirmed match 
 - All matches Best-of-Three (BO3)
 - 23 matches in total
 - FACEIT tournament infrastructure
-- The four highest-seeded teams among the 12 Round of 24 winners receive a bye directly to the Quarter-Finals. Seeding priority: VRS World Ranking, then HLTV World Ranking if no VRS-ranked teams are eligible, then ESEA League Season 59 Score if neither ranking is available.
+- The four highest-seeded teams among the 12 Round of 24 winners receive a bye directly to the Quarter-Finals. Seeding priority: VRS Europe Ranking, then HLTV World Ranking if no VRS-ranked teams are eligible, then ESEA League Season 59 Score if neither ranking is available.
 
 ## Match Schedule
 
@@ -27,7 +27,7 @@ No match times have been published for Friday, 11 December. The confirmed match 
 | Round of 12 | 8 | 4 | BO3 | **14:00 CET** |
 | Quarter-Finals | 8 | 4 | BO3 | **17:30 CET** |
 
-**Round of 12 byes:** After the Round of 24, the four highest-seeded teams among the 12 advancing teams proceed directly to the Quarter-Finals. Seeding follows this priority: (1) VRS World Ranking; (2) HLTV World Ranking, if no VRS-ranked teams are eligible; (3) ESEA League Season 59 Score, if neither VRS nor HLTV World Ranking is available for the eligible teams. The other eight teams play four Round of 12 matches. The four winners join the four bye recipients in the Quarter-Finals.
+**Round of 12 byes:** After the Round of 24, the four highest-seeded teams among the 12 advancing teams proceed directly to the Quarter-Finals. Seeding follows this priority: (1) VRS Europe Ranking; (2) HLTV World Ranking, if no VRS-ranked teams are eligible; (3) ESEA League Season 59 Score, if neither VRS nor HLTV World Ranking is available for the eligible teams. The other eight teams play four Round of 12 matches. The four winners join the four bye recipients in the Quarter-Finals.
 
 ### Sunday, 13 December 2026 — Finals
 
@@ -85,7 +85,7 @@ QF 4: Bye recipient + Round of 12 winner ─┴─ Semi-Final 2 ─┘
 5. The four Quarter-Final winners advance to the Semi-Finals.
 6. The two Semi-Final winners meet in the Grand Final.
 
-Seeding and bye allocation will be confirmed by Tournament Administration before the competition. The ranking priority is VRS World Ranking first; HLTV World Ranking if no VRS-ranked teams are eligible; and ESEA League Season 59 Score if neither VRS nor HLTV World Ranking is available for the eligible teams. The four highest-seeded teams among the 12 Round of 24 winners receive the byes.
+Seeding and bye allocation will be confirmed by Tournament Administration before the competition. The ranking priority is VRS Europe Ranking first; HLTV World Ranking if no VRS-ranked teams are eligible; and ESEA League Season 59 Score if neither VRS nor HLTV World Ranking is available for the eligible teams. The four highest-seeded teams among the 12 Round of 24 winners receive the byes.
 
 ## Matchday Requirements
 
