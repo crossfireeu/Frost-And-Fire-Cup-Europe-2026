@@ -14,7 +14,7 @@ Welcome to the official repository for **Frost & Fire Cup Europe 2026**, an onli
 | Match format | All matches BO3 |
 | Total matches | 23 |
 | Platform | FACEIT |
-| Prize pool | €1,000 |
+| Prize pool | $1,000 |
 | Player cameras | Mandatory throughout every official match |
 
 ## Tournament Structure
