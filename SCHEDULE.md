@@ -44,7 +44,7 @@ Times are CET (EET = CET + 1h). Team names are TBD until the seeding is confirme
 | 17:30 | 18:30 | Winner R16 #1 | vs | Winner R16 #2 | BO3 | Quarter-Final #1 |
 | 17:30 | 18:30 | Winner R16 #3 | vs | Winner R16 #4 | BO3 | Quarter-Final #2 |
 | 17:30 | 18:30 | Winner R16 #5 | vs | Winner R16 #6 | BO3 | Quarter-Final #3 |
-| 20:00 | 21:00 | Winner R16 #7 | vs | Winner R16 #8 | BO3 | Quarter-Final #4 |
+| 20:30 | 21:00 | Winner R16 #7 | vs | Winner R16 #8 | BO3 | Quarter-Final #4 |
 
 ### Sunday, 13 December 2026
 
