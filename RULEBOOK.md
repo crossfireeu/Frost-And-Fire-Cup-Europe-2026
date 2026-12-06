@@ -1,78 +1,82 @@
 # CROSSFIRE EU — Frost & Fire Cup Europe 2026
 
-**Counter-Strike 2 | 24 Teams | Single Elimination | All Matches BO3**  
+**Counter-Strike 2 | 24 Teams | Single Elimination | All Matches BO3, Grand Final BO5**  
 **Mandatory player cameras in all official matches**  
-**Tournament start: 11 December 2026**
+**Tournament start: 12 December 2026**
 
 See [SCHEDULE.md](SCHEDULE.md) for match timeslots and further scheduling updates.
 
 ## 1. Tournament Format
 
-The Frost & Fire Cup Europe 2026 is an online Counter-Strike 2 tournament organized by CrossFire EU, featuring 24 participating teams. The event takes place from **11–13 December 2026**. The competition uses a Single Elimination bracket and a staged progression that places eight teams in the Quarter-Finals.
+The Frost & Fire Cup Europe 2026 is an online Counter-Strike 2 tournament organized by CrossFire EU, featuring 24 participating teams. The event takes place from **12–13 December 2026**. The competition uses a Single Elimination bracket and a staged progression in which the eight highest-seeded teams receive a bye directly to the Round of 16.
 
-- **Round of 24:** 12 matches, BO3. All 24 teams compete; the 12 winners advance.
-- **Round of 12:** 4 matches, BO3. The four highest VRS-ranked teams among the 12 Round of 24 winners receive byes to the Quarter-Finals. The other eight teams compete in four matches; the four winners advance.
-- **Quarter-Finals:** 4 matches, BO3. The four Round of 12 winners join the four teams that received byes, creating an eight-team Quarter-Final stage.
+- **Round of 32:** 8 matches, BO3. Seeds 9–24 compete (9 vs 24, 10 vs 23, 11 vs 22, 12 vs 21, 13 vs 20, 14 vs 19, 15 vs 18, 16 vs 17); the 8 winners advance.
+- **Round of 16:** 8 matches, BO3. Seeds 1–8 receive byes and each plays one of the 8 Round of 32 winners; the 8 winners advance.
+- **Quarter-Finals:** 4 matches, BO3. The 8 Round of 16 winners compete for a place in the Semi-Finals.
 - **Semi-Finals:** 2 matches, BO3. The four Quarter-Final winners compete for a place in the Grand Final.
-- **Grand Final:** 1 match, BO3. The two Semi-Final winners compete for the championship.
-- All matches are played in full BO3 format. No pre-agreed results, shortened series or altered formats are permitted.
-- There are **23 matches in total**.
+- **3rd Place Decider:** 1 match, BO3. The two Semi-Final losers compete for third place.
+- **Grand Final:** 1 match, **BO5**. The two Semi-Final winners compete for the championship.
+- All matches are played in full BO3 format, and the Grand Final is played in full BO5 format. No pre-agreed results, shortened series or altered formats are permitted.
+- There are **24 matches in total** (23 BO3 matches and 1 BO5 match).
 - Player cameras are mandatory for all players throughout every official match (Section 29.2).
 
-**Seeding and bye allocation — ranking priority:** The four bye recipients are determined from the 12 teams that advance from the Round of 24, using the following ranking hierarchy:
+**Seeding and bye allocation — ranking priority:** All 24 teams are seeded before the Round of 32. Seeds 1–8 receive byes to the Round of 16. Seeding is determined using the following ranking hierarchy:
 
 1. **VRS Europe Ranking:** Teams with an eligible VRS ranking are seeded first, in ranking order.
 2. **HLTV World Ranking:** If there are no VRS-ranked teams among the eligible teams, the HLTV World Ranking is used to determine seeding.
 3. **ESEA League Season 59 Score:** If there are no eligible teams ranked in either the VRS Europe Ranking or the HLTV World Ranking, the ESEA League Season 59 Score is used to determine seeding.
 
-The applicable ranking source is used to order the eligible teams and identify the four highest-seeded teams, who receive byes directly to the Quarter-Finals. Tournament Administration will verify the relevant ranking/score data and publish the seeding and bye allocation before the Round of 12.
+The applicable ranking source is used to order the teams and identify the eight highest-seeded teams, who receive byes directly to the Round of 16. Tournament Administration will verify the relevant ranking/score data and publish the seeding and bye allocation before the Round of 32.
 
 The Grand Final winner is crowned Frost & Fire Cup Europe 2026 Champion.
 
 
 ### 1.1 Official Bracket Layout
 
-The tournament bracket follows the progression below. This layout defines qualification and the number of matches at each stage; it does not predetermine team names or exact pairings.
+The tournament bracket follows the progression below. This layout defines qualification and the number of matches at each stage; it does not predetermine team names.
 
 ```text
-ROUND OF 24 — 24 TEAMS / 12 BO3 MATCHES
+SEEDING — 24 TEAMS
+        │
+        ├── Seeds 1–8: BYE to Round of 16
+        │
+        └── Seeds 9–24 (16 teams)
                     │
-             12 match winners
+         ROUND OF 32 — 16 TEAMS
+            8 BO3 matches
+                    │
+             8 match winners
                     │
        ┌────────────┴────────────┐
        │                         │
-4 highest VRS-ranked       Remaining 8 teams
-winners receive BYES             │
-to Quarter-Finals                │
-                         ROUND OF 12
-                         4 BO3 matches
-                                │
-                         4 match winners
-       │                         │
+ Seeds 1–8 (bye)        8 Round of 32 winners
        └────────────┬────────────┘
                     │
-          QUARTER-FINALS
-             8 TEAMS
+          ROUND OF 16 — 16 TEAMS
+             8 BO3 matches
+                    │
+              8 winners
+                    │
+          QUARTER-FINALS — 8 TEAMS
              4 BO3 matches
                     │
               4 winners
                     │
-             SEMI-FINALS
-              4 TEAMS
-             2 BO3 matches
+             SEMI-FINALS — 4 TEAMS
+              2 BO3 matches
                     │
-              2 winners
-                    │
-             GRAND FINAL
-               2 TEAMS
-               1 BO3
-                    │
-                CHAMPION
+        ┌───────────┴───────────┐
+   2 winners                2 losers
+        │                       │
+   GRAND FINAL           3RD PLACE DECIDER
+    2 TEAMS / 1 BO5         2 TEAMS / 1 BO3
+        │
+    CHAMPION
 ```
 
-**Bye and pairing procedure:** The four bye recipients are the four highest-seeded teams among the 12 Round of 24 winners, determined using the ranking priority in Section 1: VRS Europe Ranking first, HLTV World Ranking if no VRS-ranked teams are eligible, and ESEA League Season 59 Score if neither ranking is available for the eligible teams. The other eight Round of 24 winners compete in the four Round of 12 matches. Each Round of 12 winner advances to the Quarter-Finals and is paired with one of the four bye recipients. Tournament Administration will publish the official bracket and confirm all Quarter-Final and Semi-Final pairings before those matches are played.
+**Bye and pairing procedure:** The eight bye recipients are seeds 1–8, determined using the ranking priority in Section 1: VRS Europe Ranking first, HLTV World Ranking if no VRS-ranked teams are eligible, and ESEA League Season 59 Score if neither ranking is available for the eligible teams. Seeds 9–24 compete in the eight Round of 32 matches (9 vs 24 through 16 vs 17). Each Round of 32 winner advances to the Round of 16 and is paired with one of the eight bye recipients (seed 1 vs the winner of 16 vs 17, seed 8 vs the winner of 9 vs 24, seed 4 vs the winner of 13 vs 20, seed 5 vs the winner of 12 vs 21, seed 2 vs the winner of 15 vs 18, seed 7 vs the winner of 10 vs 23, seed 3 vs the winner of 14 vs 19, and seed 6 vs the winner of 11 vs 22). The bracket is arranged so that seeds 1 and 2 can only meet in the Grand Final. Tournament Administration will publish the official bracket and confirm all pairings before the relevant matches are played.
 
-The bracket contains 23 matches in total: 12 Round of 24, 4 Round of 12, 4 Quarter-Finals, 2 Semi-Finals and 1 Grand Final.
+The bracket contains 24 matches in total: 8 Round of 32, 8 Round of 16, 4 Quarter-Finals, 2 Semi-Finals, 1 3rd Place Decider and 1 Grand Final.
 
 ## 2. Match Platform
 
@@ -97,6 +101,10 @@ Vetoes must be completed in the official FACEIT match room or through the proced
 7. The remaining map becomes Map 3.
 
 The team that picks a map starts on the side determined by the tournament's side-selection procedure.
+
+### 3.3 Best-of-Five Veto (Grand Final)
+
+The Grand Final is played as a BO5. The veto procedure for the Grand Final will be announced by Tournament Administration before the match and follows the general veto rules in Section 3.1.
 
 ## 4. Match Settings
 
@@ -146,7 +154,7 @@ Administration may order a round restoration when a technical interruption makes
 
 ## 11. Breaks Between Maps
 
-The standard break between maps in a BO3 is 10 minutes. Administration may extend or reduce this for scheduling, technical or broadcast reasons. Teams must be ready when the break ends.
+The standard break between maps in a BO3 or BO5 is 10 minutes. Administration may extend or reduce this for scheduling, technical or broadcast reasons. Teams must be ready when the break ends.
 
 ## 12. Cheating & Anti-Cheat
 
@@ -229,7 +237,7 @@ Penalties depend on severity, intent, competitive impact and previous violations
 
 ## 26. Match-Fixing & Competitive Integrity
 
-Match-fixing is strictly prohibited. No player, coach, team member or associated person may intentionally lose a round, map or match; manipulate a result; agree to influence an outcome; offer or accept money or benefits to manipulate competition; share confidential competitive information for betting/manipulation; agree to shorten, skip or alter a BO3; or pre-arrange a result, map outcome or round. Confirmed match-fixing may result in immediate disqualification and a permanent ban.
+Match-fixing is strictly prohibited. No player, coach, team member or associated person may intentionally lose a round, map or match; manipulate a result; agree to influence an outcome; offer or accept money or benefits to manipulate competition; share confidential competitive information for betting/manipulation; agree to shorten, skip or alter a BO3 or BO5; or pre-arrange a result, map outcome or round. Confirmed match-fixing may result in immediate disqualification and a permanent ban.
 
 ## 27. Betting
 
@@ -272,6 +280,7 @@ If a player's camera is disabled, disconnected, incorrectly positioned or otherw
 Any player with a disabled, disconnected or incorrectly positioned camera will result in a Technical Pause. Teams must resolve the issue before the match resumes. Repeated violations, unnecessary delays or refusal to comply may result in disciplinary action under Section 25, including a **DEFAULT LOSS**.
 
 These requirements apply to **all teams and all players in every official match, without exception**. Team captains and managers are responsible for ensuring that every player has the correct camera setup before their scheduled match.
+
 ## 30. Confidentiality
 
 Teams and players may receive confidential information from administration. It must not be shared publicly without authorization. This includes private administrator messages, private protest discussions, Anti-Cheat investigations, internal decisions before publication, and confidential server or tournament information.
@@ -296,4 +305,4 @@ By registering for the Frost & Fire Cup Europe 2026, every team and player confi
 
 **CROSSFIRE EU TOURNAMENT ADMINISTRATION**  
 Frost & Fire Cup Europe 2026 • Counter-Strike 2 Online Tournament
-24 Teams • Single Elimination • 23 BO3 Matches • Mandatory Webcams in Every Official Match • $1,000 Prize Pool
+24 Teams • Single Elimination • 24 Matches (23 BO3 + 1 BO5 Grand Final) • Mandatory Webcams in Every Official Match • $1,000 Prize Pool
