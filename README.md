@@ -8,24 +8,25 @@ Welcome to the official repository for **Frost & Fire Cup Europe 2026**, an onli
 |---|---|
 | Game | Counter-Strike 2 |
 | Organizer | CrossFire EU |
-| Dates | 11–13 December 2026 |
+| Dates | 12–13 December 2026 |
 | Teams | 24 |
 | Format | Single Elimination |
-| Match format | All matches BO3 |
-| Total matches | 23 |
+| Match format | All matches BO3, except the Grand Final (BO5) |
+| Total matches | 24 (including the 3rd Place Decider) |
 | Platform | FACEIT |
 | Prize pool | $1,000 |
 | Player cameras | Mandatory throughout every official match |
 
 ## Tournament Structure
 
-- Round of 24 — 12 BO3 matches
-- Round of 12 — 6 BO3 matches
-- Quarterfinals — 2 BO3 matches
+- Round of 32 — 8 BO3 matches
+- Round of 16 — 8 BO3 matches
+- Quarterfinals — 4 BO3 matches
 - Semifinals — 2 BO3 matches
-- Grand Final — 1 BO3 match
+- 3rd Place Decider — 1 BO3 match
+- Grand Final — 1 BO5 match
 
-The two highest-seeded teams receive a bye directly to the Semifinals. The two Quarterfinal winners join them. Seeding and bye allocation will be confirmed by Tournament Administration before the competition.
+The eight highest-seeded teams (seeds 1–8) receive a bye directly to the Round of 16. Seeds 9–24 play the Round of 32, and its eight winners face seeds 1–8 in the Round of 16. Seeding and bye allocation will be confirmed by Tournament Administration before the competition.
 
 ## Official Documents
 
