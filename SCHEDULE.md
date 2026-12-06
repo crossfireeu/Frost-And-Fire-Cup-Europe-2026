@@ -50,10 +50,10 @@ Times are CET (EET = CET + 1h). Team names are TBD until the seeding is confirme
 
 | CET | EET | Team | VS | Team | Format | Round |
 |---|---|---|---|---|---|---|
-| 12:00 | 13:00 | Winner QF #1 | vs | Winner QF #2 | BO3 | Semi-Final #1 |
-| 15:00 | 16:00 | Winner QF #3 | vs | Winner QF #4 | BO3 | Semi-Final #2 |
-| 17:30 | 18:30 | Loser SF #1 | vs | Loser SF #2 | BO3 | 3rd Place Decider |
-| 18:00 | 19:00 | Winner SF #1 | vs | Winner SF #2 | **BO5** | **Grand Final** |
+| 11:00 | 12:00 | Winner QF #1 | vs | Winner QF #2 | BO3 | Semi-Final #1 |
+| 14:00 | 15:00 | Winner QF #3 | vs | Winner QF #4 | BO3 | Semi-Final #2 |
+| 17:00 | 18:00 | Loser SF #1 | vs | Loser SF #2 | BO3 | 3rd Place Decider |
+| 17:00 | 18:00 | Winner SF #1 | vs | Winner SF #2 | **BO5** | **Grand Final** |
 
 ## Bracket Progression
 
