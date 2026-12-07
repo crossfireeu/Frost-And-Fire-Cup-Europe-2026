@@ -25,6 +25,7 @@ The Frost & Fire Cup Europe 2026 is an online Counter-Strike 2 tournament organi
 1. **VRS Europe Ranking:** Teams with an eligible VRS ranking are seeded first, in ranking order.
 2. **HLTV World Ranking:** If there are no VRS-ranked teams among the eligible teams, the HLTV World Ranking is used to determine seeding.
 3. **ESEA League Season 59 Score:** If there are no eligible teams ranked in either the VRS Europe Ranking or the HLTV World Ranking, the ESEA League Season 59 Score is used to determine seeding.
+4. **Average Team Faceit ELO:** If there are no eligible teams ranked in either the VRS Europe Ranking or the HLTV World Ranking or  the ESEA League Season 59 Score, the Average Team Faceit Elo is used to determine seeding.
 
 The applicable ranking source is used to order the teams and identify the eight highest-seeded teams, who receive byes directly to the Round of 16. Tournament Administration will verify the relevant ranking/score data and publish the seeding and bye allocation before the Round of 32.
 
